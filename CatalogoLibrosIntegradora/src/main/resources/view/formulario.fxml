@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.catalogolibrosintegradora.controller.FormController">
+
+    <Label text="Nuevo Libro"/>
+
+    <TextField fx:id="txtIsbn" promptText="ISBN"/>
+    <TextField fx:id="txtTitulo" promptText="Título"/>
+    <TextField fx:id="txtAutor" promptText="Autor"/>
+    <TextField fx:id="txtAnio" promptText="Año"/>
+    <TextField fx:id="txtGenero" promptText="Género"/>
+
+    <CheckBox fx:id="chkDisponible" text="Disponible"/>
+
+    <HBox spacing="10">
+        <Button text="Guardar" onAction="#guardar"/>
+        <Button text="Cancelar" onAction="#cancelar"/>
+    </HBox>
+
+</VBox>

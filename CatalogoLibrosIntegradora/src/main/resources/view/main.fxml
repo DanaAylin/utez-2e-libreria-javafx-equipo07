@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.catalogolibrosintegradora.controller.MainController">
+
+    <Label text="Catálogo de Libros" />
+
+    <TableView fx:id="tabla" prefHeight="200">
+        <columns>
+            <TableColumn fx:id="colIsbn" text="ISBN" />
+            <TableColumn fx:id="colTitulo" text="Título" />
+            <TableColumn fx:id="colAutor" text="Autor" />
+            <TableColumn fx:id="colAnio" text="Año" />
+            <TableColumn fx:id="colGenero" text="Género" />
+            <TableColumn fx:id="colDisponible" text="Disponible" />
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Nuevo" onAction="#nuevoLibro"/>
+        <Button text="Editar" onAction="#editarLibro"/>
+        <Button text="Eliminar" onAction="#eliminarLibro"/>
+        <Button text="Ver detalle" onAction="#verDetalle"/>
+        <Button text="Exportar" onAction="#exportar"/>
+    </HBox>
+
+</VBox>
